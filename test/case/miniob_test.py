@@ -14,6 +14,8 @@ from typing import List, Tuple
 from enum import Enum
 try:
   from argparse import ArgumentParser
+import utils.transport
+import utils.session
 except:
   print("cannot load argparse module")
   exit(1)
